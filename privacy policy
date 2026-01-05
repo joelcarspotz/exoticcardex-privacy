@@ -1,0 +1,61 @@
+1. Introduction
+
+Exotic Car DEX (“the bot”) is a Discord bot designed to provide interactive and entertainment-focused features related to exotic cars within Discord servers. This Privacy Policy explains what data the bot may access, how it is used, and how it is protected.
+
+By inviting or using Exotic Car DEX, you agree to this Privacy Policy.
+
+2. Data the Bot May Access
+
+Exotic Car DEX may access the following data strictly as required for its functionality:
+
+Discord user IDs
+
+Discord server (guild) IDs
+
+Message content only when users intentionally interact with the bot (e.g., commands)
+
+Basic interaction and command metadata
+
+The bot does not collect personal information such as real names, email addresses, IP addresses, or physical locations.
+
+3. How the Data Is Used
+
+The data accessed by Exotic Car DEX is used solely to:
+
+Process and respond to user commands
+
+Provide in-server features and interactions
+
+Maintain basic functionality and performance
+
+Message content is processed in real time and is not permanently stored, logged, or shared.
+
+4. Data Storage
+
+Exotic Car DEX does not store message content.
+If any data is temporarily cached for functionality, it is kept only as long as necessary and is automatically cleared.
+
+5. Data Sharing
+
+Exotic Car DEX does not sell, share, or distribute user data to third parties.
+All data usage complies with Discord’s Developer Terms of Service and Privacy Guidelines.
+
+6. Data Security
+
+Reasonable technical measures are taken to protect the bot and prevent unauthorized access to any data it may process.
+
+7. User Rights
+
+Users may stop data processing at any time by:
+
+Removing the bot from their server, or
+
+Ceasing interaction with the bot
+
+8. Changes to This Policy
+
+This Privacy Policy may be updated from time to time. Any changes will be reflected by updating the “Last updated” date.
+
+9. Contact
+
+For questions or concerns regarding this Privacy Policy, please contact the bot owner or administrator through Discord.
